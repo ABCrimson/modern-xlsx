@@ -67,7 +67,7 @@ wasm-bindgen-test = "=0.3.80"
 pretty_assertions = "=1.4.1"
 proptest = "=1.12.0"
 # Independent MS-CFB reader/writer: builds conformant compound files for the OLE2 reader tests
-cfb = "=0.16.0"
+cfb = "=0.17.0"
 # Cargo-flavoured SemVer parser: the wasm bridge test asserts version() parses
 semver = "=1.0.28"
 # Benchmarks only (crates/modern-xlsx-core/benches); plotters and rayon stay off
